@@ -1,0 +1,19 @@
+JADWALKU - cara membuat APK lewat GitHub
+
+Isi folder ini:
+  index.html            -> aplikasinya
+  debug.keystore.b64    -> kunci tanda tangan tetap (supaya update bisa menimpa tanpa hapus data)
+  .github/workflows/build.yml -> resep build otomatis
+
+Langkah:
+1. Ekstrak zip ini dulu (di HP: aplikasi File -> ekstrak). GitHub tidak mengekstrak zip sendiri.
+2. Buat repo baru di GitHub.
+3. Add file -> Upload files: unggah index.html dan debug.keystore.b64. Commit.
+4. Add file -> Create new file. Di kolom nama ketik: .github/workflows/build.yml
+   (garis miring harus diketik supaya folder terbentuk). Tempel seluruh isi build.yml. Commit.
+5. Buka tab Actions, tunggu build sekitar 5-10 menit sampai centang hijau.
+6. Buka Releases di repo, unduh Jadwalku.apk, lalu pasang. Izinkan sumber tidak dikenal kalau diminta.
+
+Update berikutnya: ganti index.html di repo (ikon pensil / Upload files), commit, tunggu build, unduh APK baru dan pasang menimpa.
+Buat backup dulu di menu Atur di aplikasi.
+Jangan ganti atau hapus debug.keystore.b64, nanti APK baru tidak bisa menimpa yang lama.
